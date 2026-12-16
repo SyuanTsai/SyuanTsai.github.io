@@ -5,7 +5,7 @@ last_modified_at: 2026-12-16
 description: "整理 AI 軟體工廠演講分享的規格先行、Agent 分工、獨立驗收、MCP 權限限制及模型成本控制，呈現講者的工作流程與案例。"
 categories: [code]
 tags: [code-review, maintainability]
-draft: true
+draft: false
 ---
 
 AI Agent 可以快速寫出程式碼，但當開發速度增加，工程師需要確認的重點也從程式碼產量轉向實際交付成果。講者以自己在開發過程中的經驗為例，分享如何讓 Agent 從單次 Coding 任務，逐步進入具有規格、分工、驗收與人工核准的軟體工作流。[^conference]
@@ -81,5 +81,5 @@ AI Agent 可以快速寫出程式碼，但當開發速度增加，工程師需�
 
 | 日期 | 更新內容 |
 | --- | --- |
-| 2026-12-16 | 審閱草稿：聚焦演講內容，未發布 |
+| 2026-12-16 | 初版發布 |
 {: .update-history}

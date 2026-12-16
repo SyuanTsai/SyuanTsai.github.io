@@ -37,7 +37,7 @@ class ArticleValidationTests(unittest.TestCase):
     def test_repository_posts_follow_the_complete_article_contract(self) -> None:
         errors, post_count, _ = validate_repository(ROOT)
 
-        self.assertEqual(2, post_count)
+        self.assertEqual(4, post_count)
         self.assertEqual([], errors)
 
     def test_taxonomy_requires_one_registered_category_and_one_to_five_tags(self) -> None:

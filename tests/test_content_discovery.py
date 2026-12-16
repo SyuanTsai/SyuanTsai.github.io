@@ -21,13 +21,15 @@ class ContentDiscoveryTests(unittest.TestCase):
     def test_generated_taxonomy_and_archive_pages_are_current(self) -> None:
         pages = expected_pages(ROOT)
 
-        self.assertEqual(9, len(pages))
+        self.assertEqual(10, len(pages))
         self.assertEqual([], check(ROOT, pages))
 
-    def test_every_post_has_one_date_based_canonical_url_and_legacy_redirect(self) -> None:
+    def test_every_post_has_one_date_based_canonical_url_and_expected_redirects(self) -> None:
         expected_urls = {
             "/2022/05/11/sql-server-merge.html",
             "/2025/12/14/code-review-alignment-for-long-term-maintenance.html",
+            "/2026/12/16/building-verifiable-ai-agent-workflows.html",
+            "/2026/12/16/devfest-agent-factory-verified-workflow.html",
         }
         expected_redirects = {
             "_posts/2022-05-11-sql-server-merge.markdown": {
@@ -38,6 +40,8 @@ class ContentDiscoveryTests(unittest.TestCase):
                 "/code/review/2025/12/14/Code-Review-Alignment-for-Long-Term-Maintenance.html",
                 "/Code/2025/12/14/Code-Review-Alignment-for-Long-Term-Maintenance.html",
             },
+            "_posts/2026-12-16-building-verifiable-ai-agent-workflows.markdown": set(),
+            "_posts/2026-12-16-devfest-agent-factory-verified-workflow.markdown": set(),
         }
         actual_urls: set[str] = set()
 
@@ -48,7 +52,7 @@ class ContentDiscoveryTests(unittest.TestCase):
             self.assertGreaterEqual(len(document.fields["tags"]), 1)
             self.assertEqual(
                 expected_redirects[repository_relative_key(path, ROOT)],
-                set(document.fields["redirect_from"]),
+                set(document.fields.get("redirect_from", [])),
             )
 
         self.assertEqual(expected_urls, actual_urls)

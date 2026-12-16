@@ -25,7 +25,7 @@ assets:
     alt: "需求以畫面、錄影或簡報輸入，由 Agent 整理 Spec，開發與獨立驗收後由人員確認關鍵操作。"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: devfest-agent-factory-verified-workflow/independent-verification
     content_id: devfest-agent-factory-verified-workflow
@@ -47,7 +47,7 @@ assets:
     alt: "開發與驗收 Agent 分別讀取同一規格，開發提供應用程式，驗收 Agent 不讀程式碼而以 E2E 操作核對預期畫面。"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: devfest-agent-factory-verified-workflow/multi-agent-workflow
     content_id: devfest-agent-factory-verified-workflow
@@ -69,7 +69,7 @@ assets:
     alt: "儀表板分派任務至不同 Agent，各自開發並透過 Git Workflow 整合，呈現即時任務狀態。"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: devfest-agent-factory-verified-workflow/control-execution-boundary
     content_id: devfest-agent-factory-verified-workflow
@@ -91,7 +91,7 @@ assets:
     alt: "中央 Agent 負責調度，透過 MCP 限定可操作的路徑及工作，實際執行於地端或雲端，敏感憑證與高風險操作保留控制。"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: devfest-agent-factory-verified-workflow/model-routing-cost-tradeoff
     content_id: devfest-agent-factory-verified-workflow
@@ -113,7 +113,7 @@ assets:
     alt: "例行工作優先低成本模型，探索或重型任務需要時採用強模型；快取命中亦影響費用。"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: article-template/rocket-example
     content_id: article-template
@@ -133,4 +133,202 @@ assets:
     delivery_url: https://github.com/user-attachments/assets/becf7d8d-5487-4f6c-b55e-23b80312e508
     alt: "紫色火箭向右上方升空，尾部帶有橘色火焰"
     uploaded_at: 2026-08-30
+    status: in-use
+
+  - id: building-verifiable-ai-agent-workflows/automation-evolution
+    content_id: building-verifiable-ai-agent-workflows
+    issue:
+      number: 19
+      url: https://github.com/SyuanTsai/Media-Assets/issues/19
+      record: "body"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/132baf8f-d82d-4ecf-8c03-8e97f427dff4
+      description: "本文章草稿原創圖解；非講者投影片"
+      semantic_filename: automation-evolution-5cd0d576.png
+      sha256: 5cd0d576b7e83a0d8421b5c77b35cfea925f25d0aa71bf3c018bf2762866d642
+      bytes: 49627
+      content_type: image/png
+      width: 1320
+      height: 385
+    delivery_url: https://github.com/user-attachments/assets/132baf8f-d82d-4ecf-8c03-8e97f427dff4
+    alt: "人工開發到 CI/CD 到 AI 工作流，瓶頸由撰寫轉為驗證"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: in-use
+
+  - id: building-verifiable-ai-agent-workflows/agent-capabilities
+    content_id: building-verifiable-ai-agent-workflows
+    issue:
+      number: 19
+      url: https://github.com/SyuanTsai/Media-Assets/issues/19
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/19#issuecomment-7756844848"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/dcfb4546-127c-42e3-854e-1d760c36f3ae
+      description: "本文章草稿原創圖解；非講者投影片"
+      semantic_filename: agent-capabilities-40d34322.png
+      sha256: 40d343227f0109e97dbc5c7ea2c780da074c0db47d0f9ab55f431f061ea871ba
+      bytes: 58726
+      content_type: image/png
+      width: 1320
+      height: 570
+    delivery_url: https://github.com/user-attachments/assets/dcfb4546-127c-42e3-854e-1d760c36f3ae
+    alt: "Slash Command 與 Workflow 協調 Skill、Sub-Agent、MCP，Hook 作為驗證關卡"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: in-use
+
+  - id: building-verifiable-ai-agent-workflows/knowledge-layers
+    content_id: building-verifiable-ai-agent-workflows
+    issue:
+      number: 19
+      url: https://github.com/SyuanTsai/Media-Assets/issues/19
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/19#issuecomment-7756857137"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/f0126f7e-0800-4ac5-b27b-870fef07b89d
+      description: "本文章草稿原創圖解；非講者投影片"
+      semantic_filename: knowledge-layers-c46702b6.png
+      sha256: c46702b670b51b85f2135cbf37f02b85d040e7084f47e3d7ee0f0ae93ad126cd
+      bytes: 71963
+      content_type: image/png
+      width: 1320
+      height: 508
+    delivery_url: https://github.com/user-attachments/assets/f0126f7e-0800-4ac5-b27b-870fef07b89d
+    alt: "Rules、Skill、Spec、Workflow、Knowledge 五種資訊的責任分層"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: in-use
+
+  - id: building-verifiable-ai-agent-workflows/development-workflow
+    content_id: building-verifiable-ai-agent-workflows
+    issue:
+      number: 19
+      url: https://github.com/SyuanTsai/Media-Assets/issues/19
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/19#issuecomment-7756857890"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/7cae34b8-f3f7-4297-b329-980f271a2b8e
+      description: "本文章草稿原創圖解；非講者投影片"
+      semantic_filename: development-workflow-d6a2b729.png
+      sha256: d6a2b729da378f176c062bc85cd1b31cfcace6ff1245b66950c613ea7401d81c
+      bytes: 99347
+      content_type: image/png
+      width: 1320
+      height: 765
+    delivery_url: https://github.com/user-attachments/assets/7cae34b8-f3f7-4297-b329-980f271a2b8e
+    alt: "需求釐清、規格、拆任務、人工確認、自動化開發、品質審查、E2E 測試、證據、人工驗收與合併"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: in-use
+
+  - id: building-verifiable-ai-agent-workflows/horizontal-vertical-slicing
+    content_id: building-verifiable-ai-agent-workflows
+    issue:
+      number: 19
+      url: https://github.com/SyuanTsai/Media-Assets/issues/19
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/19#issuecomment-7756858696"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/0eede352-2c4c-41f0-b2d2-9a22ce7879ed
+      description: "本文章草稿原創圖解；非講者投影片"
+      semantic_filename: horizontal-vertical-slicing-ef270669.png
+      sha256: ef27066984e7aa9e7b1b18c3dcbfcd363a57db9da8461741ad299ee4a841028b
+      bytes: 44450
+      content_type: image/png
+      width: 1320
+      height: 544
+    delivery_url: https://github.com/user-attachments/assets/0eede352-2c4c-41f0-b2d2-9a22ce7879ed
+    alt: "相同四個技術層級，水平切分逐層完成，垂直切分依功能跨層驗證"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: in-use
+
+  - id: building-verifiable-ai-agent-workflows/api-contract-parallel-development
+    content_id: building-verifiable-ai-agent-workflows
+    issue:
+      number: 19
+      url: https://github.com/SyuanTsai/Media-Assets/issues/19
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/19#issuecomment-7756859569"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/edff828e-6bfe-4d5a-81a1-8da03f18f365
+      description: "本文章草稿原創圖解；非講者投影片"
+      semantic_filename: api-contract-parallel-development-d9c31dcc.png
+      sha256: d9c31dccc9766eab98ff52409abc674263012346f7e8d5192b357a6529e34362
+      bytes: 36730
+      content_type: image/png
+      width: 1320
+      height: 450
+    delivery_url: https://github.com/user-attachments/assets/edff828e-6bfe-4d5a-81a1-8da03f18f365
+    alt: "API Contract 是前端與後端 Agent 的共同前置條件，完成後經整合和 E2E 測試"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: in-use
+
+  - id: building-verifiable-ai-agent-workflows/quality-gate-review
+    content_id: building-verifiable-ai-agent-workflows
+    issue:
+      number: 19
+      url: https://github.com/SyuanTsai/Media-Assets/issues/19
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/19#issuecomment-7756860438"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/b5cf3598-6583-40ca-9649-397492a8c959
+      description: "本文章草稿原創圖解；非講者投影片"
+      semantic_filename: quality-gate-review-0c9172c1.png
+      sha256: 0c9172c112afdd49720b7e6790663975b014f0ae9e5b8865d34871c1a9bcf2e7
+      bytes: 52264
+      content_type: image/png
+      width: 1320
+      height: 485
+    delivery_url: https://github.com/user-attachments/assets/b5cf3598-6583-40ca-9649-397492a8c959
+    alt: "Coding Agent 經固定驗證工具與唯讀 Reviewer，交付證據並以 PASS FAIL BLOCKED 分流"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: in-use
+
+  - id: building-verifiable-ai-agent-workflows/knowledge-feedback-loop
+    content_id: building-verifiable-ai-agent-workflows
+    issue:
+      number: 19
+      url: https://github.com/SyuanTsai/Media-Assets/issues/19
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/19#issuecomment-7756861351"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/9f81790a-2a70-4f7f-8530-1e85932f2d00
+      description: "本文章草稿原創圖解；非講者投影片"
+      semantic_filename: knowledge-feedback-loop-d29e86fd.png
+      sha256: d29e86fd2240c2620ea6d0bceb25a6a950e31fe0853cf2d701c56b12febb0d5d
+      bytes: 46295
+      content_type: image/png
+      width: 1320
+      height: 435
+    delivery_url: https://github.com/user-attachments/assets/9f81790a-2a70-4f7f-8530-1e85932f2d00
+    alt: "發現問題、分析原因、改善機制、再次驗證形成循環"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: in-use
+
+  - id: building-verifiable-ai-agent-workflows/automation-maturity
+    content_id: building-verifiable-ai-agent-workflows
+    issue:
+      number: 19
+      url: https://github.com/SyuanTsai/Media-Assets/issues/19
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/19#issuecomment-7756862176"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/90002888-24e0-4c1f-ae56-bc0592d56736
+      description: "本文章草稿原創圖解；非講者投影片"
+      semantic_filename: automation-maturity-7ab5624b.png
+      sha256: 7ab5624b4c9436e00a3596abe56befc42e4b5798d035e2994b0c5f5abd602695
+      bytes: 45380
+      content_type: image/png
+      width: 1320
+      height: 445
+    delivery_url: https://github.com/user-attachments/assets/90002888-24e0-4c1f-ae56-bc0592d56736
+    alt: "成熟度由人類監督、人工檢查證據、自動派工到符合條件自動交付"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
     status: in-use
