@@ -29,6 +29,7 @@ class ContentDiscoveryTests(unittest.TestCase):
             "/2022/05/11/sql-server-merge.html",
             "/2025/12/14/code-review-alignment-for-long-term-maintenance.html",
             "/2026/12/16/building-verifiable-ai-agent-workflows.html",
+            "/2026/12/16/devfest-agent-factory-verified-workflow.html",
         }
         expected_redirects = {
             "_posts/2022-05-11-sql-server-merge.markdown": {
@@ -40,6 +41,7 @@ class ContentDiscoveryTests(unittest.TestCase):
                 "/Code/2025/12/14/Code-Review-Alignment-for-Long-Term-Maintenance.html",
             },
             "_posts/2026-12-16-building-verifiable-ai-agent-workflows.markdown": set(),
+            "_posts/2026-12-16-devfest-agent-factory-verified-workflow.markdown": set(),
         }
         actual_urls: set[str] = set()
 
