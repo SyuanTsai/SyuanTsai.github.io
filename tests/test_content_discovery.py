@@ -45,6 +45,7 @@ class ContentDiscoveryTests(unittest.TestCase):
                 "/Code/2025/12/14/Code-Review-Alignment-for-Long-Term-Maintenance.html",
             },
             "_posts/2026-12-16-building-verifiable-ai-agent-workflows.markdown": set(),
+            "_posts/2026-12-16-devfest-agent-factory-verified-workflow.markdown": set(),
         }
         canonical_urls: set[str] = set()
         redirects_by_post: dict[str, set[str]] = {}
