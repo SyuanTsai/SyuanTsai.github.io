@@ -5,10 +5,9 @@ last_modified_at: 2026-12-16
 description: "整理 DevFest Taipei 2026 Antigravity 議程，透過九張圖解說明規格驅動開發、平行分工、獨立審查與交付證據，逐步建立可驗證的 AI 開發工作流。"
 categories: [code]
 tags: [code-review, maintainability]
-draft: true
 ---
 
-議程日期 2026/12/13　｜　12:00–12:40（台北時間）　｜　講者 ATai
+議程日期 2026/12/13　｜　12:00–12:40（台北時間）　｜　講者 ATai[^devfest-agenda][^gdg-taipei-event]
 
 AI 已經能快速產出程式碼，但產出不等於交付。當開發速度增加，如何確認需求、程式碼與測試結果是否可靠，反而成為更重要的工程問題。
 
@@ -134,8 +133,11 @@ Slash Command 用於明確啟動任務；Skill 封裝可重用的方法；MCP �
 ## 參考資料
 {: #references}
 
-1. [DevFest Taipei 2026 官方議程](https://devfest-taipei.gdg.tw/2026/) — ATai，2026-12-13，博雅 202。
-2. [GDG Taipei 活動頁面](https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2026/)
+[^devfest-agenda]: [DevFest Taipei 2026 官方議程](https://devfest-taipei.gdg.tw/2026/) — ATai，2026-12-13，博雅 202。
+[^gdg-taipei-event]: [GDG Taipei 活動頁面](https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2026/)
+
+1. 引用資料由系統自動產生
+{:footnotes}
 
 本文是議程觀念整理與工程實務延伸，非演講逐字稿；所有圖解由本文重新繪製，非講者投影片。
 
@@ -144,5 +146,5 @@ Slash Command 用於明確啟動任務；Skill 封裝可重用的方法；MCP �
 
 | 日期 | 更新內容 |
 | --- | --- |
-| 2026-12-16 | 初版草稿，尚未發布。 |
+| 2026-12-16 | 初版發布 |
 {: .update-history}

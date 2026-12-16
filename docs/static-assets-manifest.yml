@@ -45,7 +45,7 @@ assets:
     alt: "人工開發到 CI/CD 到 AI 工作流，瓶頸由撰寫轉為驗證"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: building-verifiable-ai-agent-workflows/agent-capabilities
     content_id: building-verifiable-ai-agent-workflows
@@ -67,7 +67,7 @@ assets:
     alt: "Slash Command 與 Workflow 協調 Skill、Sub-Agent、MCP，Hook 作為驗證關卡"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: building-verifiable-ai-agent-workflows/knowledge-layers
     content_id: building-verifiable-ai-agent-workflows
@@ -89,7 +89,7 @@ assets:
     alt: "Rules、Skill、Spec、Workflow、Knowledge 五種資訊的責任分層"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: building-verifiable-ai-agent-workflows/development-workflow
     content_id: building-verifiable-ai-agent-workflows
@@ -111,7 +111,7 @@ assets:
     alt: "需求釐清、規格、拆任務、人工確認、自動化開發、品質審查、E2E 測試、證據、人工驗收與合併"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: building-verifiable-ai-agent-workflows/horizontal-vertical-slicing
     content_id: building-verifiable-ai-agent-workflows
@@ -133,7 +133,7 @@ assets:
     alt: "相同四個技術層級，水平切分逐層完成，垂直切分依功能跨層驗證"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: building-verifiable-ai-agent-workflows/api-contract-parallel-development
     content_id: building-verifiable-ai-agent-workflows
@@ -155,7 +155,7 @@ assets:
     alt: "API Contract 是前端與後端 Agent 的共同前置條件，完成後經整合和 E2E 測試"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: building-verifiable-ai-agent-workflows/quality-gate-review
     content_id: building-verifiable-ai-agent-workflows
@@ -177,7 +177,7 @@ assets:
     alt: "Coding Agent 經固定驗證工具與唯讀 Reviewer，交付證據並以 PASS FAIL BLOCKED 分流"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: building-verifiable-ai-agent-workflows/knowledge-feedback-loop
     content_id: building-verifiable-ai-agent-workflows
@@ -199,7 +199,7 @@ assets:
     alt: "發現問題、分析原因、改善機制、再次驗證形成循環"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
 
   - id: building-verifiable-ai-agent-workflows/automation-maturity
     content_id: building-verifiable-ai-agent-workflows
@@ -221,4 +221,4 @@ assets:
     alt: "成熟度由人類監督、人工檢查證據、自動派工到符合條件自動交付"
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
-    status: draft
+    status: in-use
