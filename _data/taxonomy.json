@@ -13,12 +13,32 @@
   ],
   "tags": [
     {
+      "slug": "ai-agent",
+      "name": "AI Agent"
+    },
+    {
+      "slug": "api-gateway",
+      "name": "API Gateway"
+    },
+    {
       "slug": "code-review",
       "name": "Code Review"
     },
     {
+      "slug": "devfest",
+      "name": "DevFest"
+    },
+    {
+      "slug": "google-cloud",
+      "name": "Google Cloud"
+    },
+    {
       "slug": "maintainability",
       "name": "Maintainability"
+    },
+    {
+      "slug": "mcp",
+      "name": "MCP"
     },
     {
       "slug": "merge",

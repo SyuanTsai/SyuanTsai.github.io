@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from generate_discovery_pages import check, expected_pages  # noqa: E402
-from validate_posts import parse_front_matter, post_output_url  # noqa: E402
+from validate_posts import discover_markdown, parse_front_matter, post_output_url  # noqa: E402
 
 
 def repository_relative_key(path: PurePath, root: PurePath) -> str:
@@ -19,18 +19,22 @@ def repository_relative_key(path: PurePath, root: PurePath) -> str:
 
 class ContentDiscoveryTests(unittest.TestCase):
     def test_generated_taxonomy_and_archive_pages_are_current(self) -> None:
+        taxonomy = json.loads((ROOT / "_data/taxonomy.json").read_text(encoding="utf-8"))
+        expected_paths = {
+            Path(group) / f"{entry['slug']}.markdown"
+            for group in ("categories", "tags")
+            for entry in taxonomy[group]
+        }
+        expected_paths.update(
+            Path("archives") / path.name[:4] / f"{path.name[5:7]}.markdown"
+            for path in discover_markdown(ROOT / "_posts")
+        )
         pages = expected_pages(ROOT)
 
-        self.assertEqual(10, len(pages))
+        self.assertEqual(expected_paths, set(pages))
         self.assertEqual([], check(ROOT, pages))
 
-    def test_every_post_has_one_date_based_canonical_url_and_expected_redirects(self) -> None:
-        expected_urls = {
-            "/2022/05/11/sql-server-merge.html",
-            "/2025/12/14/code-review-alignment-for-long-term-maintenance.html",
-            "/2026/12/16/building-verifiable-ai-agent-workflows.html",
-            "/2026/12/16/devfest-agent-factory-verified-workflow.html",
-        }
+    def test_posts_have_unique_date_based_canonical_urls_and_keep_legacy_redirects(self) -> None:
         expected_redirects = {
             "_posts/2022-05-11-sql-server-merge.markdown": {
                 "/mssql/2022/05/11/sql-server-merge.html",
@@ -43,19 +47,28 @@ class ContentDiscoveryTests(unittest.TestCase):
             "_posts/2026-12-16-building-verifiable-ai-agent-workflows.markdown": set(),
             "_posts/2026-12-16-devfest-agent-factory-verified-workflow.markdown": set(),
         }
-        actual_urls: set[str] = set()
+        canonical_urls: set[str] = set()
+        redirects_by_post: dict[str, set[str]] = {}
 
-        for path in sorted((ROOT / "_posts").glob("*.markdown")):
-            document = parse_front_matter(path)
-            actual_urls.add(post_output_url(document))
-            self.assertEqual(1, len(document.fields["categories"]))
-            self.assertGreaterEqual(len(document.fields["tags"]), 1)
-            self.assertEqual(
-                expected_redirects[repository_relative_key(path, ROOT)],
-                set(document.fields.get("redirect_from", [])),
-            )
+        for path in discover_markdown(ROOT / "_posts"):
+            post_key = repository_relative_key(path, ROOT)
+            with self.subTest(post=post_key):
+                document = parse_front_matter(path)
+                year, month, day, slug = path.stem.split("-", 3)
+                canonical_url = post_output_url(document)
 
-        self.assertEqual(expected_urls, actual_urls)
+                self.assertEqual(f"/{year}/{month}/{day}/{slug}.html", canonical_url)
+                self.assertNotIn(canonical_url, canonical_urls)
+                self.assertEqual(1, len(document.fields["categories"]))
+                self.assertGreaterEqual(len(document.fields["tags"]), 1)
+
+                canonical_urls.add(canonical_url)
+                redirects_by_post[post_key] = set(document.fields.get("redirect_from", []))
+
+        for post_key, redirects in expected_redirects.items():
+            with self.subTest(post=post_key):
+                self.assertIn(post_key, redirects_by_post)
+                self.assertEqual(redirects, redirects_by_post[post_key])
 
     def test_legacy_redirect_lookup_uses_posix_keys_on_windows(self) -> None:
         root = PureWindowsPath("C:/repository")
