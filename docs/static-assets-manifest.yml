@@ -24,3 +24,113 @@ assets:
     alt: "紫色火箭向右上方升空，尾部帶有橘色火焰"
     uploaded_at: 2026-08-30
     status: in-use
+
+  - id: devfest-agent-factory-verified-workflow/spec-to-verified-delivery
+    content_id: devfest-agent-factory-verified-workflow
+    issue:
+      number: 20
+      url: https://github.com/SyuanTsai/Media-Assets/issues/20
+      record: body
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/3868ae3b-a47e-41d8-8654-0ea61aec74e6
+      description: "從需求畫面到可驗收交付。原創圖解，依現場演講內容重新繪製。"
+      semantic_filename: spec-to-verified-delivery-e9b47cfe.svg
+      sha256: e9b47cfeca3173ff3089d83b27dfd18d434447aa6724f4c4862fe80c7a9ae0f8
+      bytes: 2692
+      content_type: image/svg+xml
+      width: 800
+      height: 650
+    delivery_url: https://github.com/user-attachments/assets/3868ae3b-a47e-41d8-8654-0ea61aec74e6
+    alt: "需求以畫面、錄影或簡報輸入，由 Agent 整理 Spec，開發與獨立驗收後由人員確認關鍵操作。"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: draft
+
+  - id: devfest-agent-factory-verified-workflow/independent-verification
+    content_id: devfest-agent-factory-verified-workflow
+    issue:
+      number: 20
+      url: https://github.com/SyuanTsai/Media-Assets/issues/20
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/20#issuecomment-7757187331"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/4bf57cf5-bc9b-403f-bfe2-3f48a7632c23
+      description: "同一份規格，不同的任務角色。原創圖解，依現場演講內容重新繪製。"
+      semantic_filename: independent-verification-6321eea6.svg
+      sha256: 6321eea687d428b3d8a6b183a888fa3a9bdffc503cbe674f553730e33ba74fd6
+      bytes: 2637
+      content_type: image/svg+xml
+      width: 800
+      height: 510
+    delivery_url: https://github.com/user-attachments/assets/4bf57cf5-bc9b-403f-bfe2-3f48a7632c23
+    alt: "開發與驗收 Agent 分別讀取同一規格，開發提供應用程式，驗收 Agent 不讀程式碼而以 E2E 操作核對預期畫面。"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: draft
+
+  - id: devfest-agent-factory-verified-workflow/multi-agent-workflow
+    content_id: devfest-agent-factory-verified-workflow
+    issue:
+      number: 20
+      url: https://github.com/SyuanTsai/Media-Assets/issues/20
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/20#issuecomment-7757188366"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/8ee92b9e-0302-4b20-a237-f50e0ea1e1b5
+      description: "多個 Agent 並行處理工作。原創圖解，依現場演講內容重新繪製。"
+      semantic_filename: multi-agent-workflow-29bf9880.svg
+      sha256: 29bf9880a4d82fb01221b7f32a57a7df81f89233499aefe567de24e23cd9ce16
+      bytes: 2302
+      content_type: image/svg+xml
+      width: 800
+      height: 590
+    delivery_url: https://github.com/user-attachments/assets/8ee92b9e-0302-4b20-a237-f50e0ea1e1b5
+    alt: "儀表板分派任務至不同 Agent，各自開發並透過 Git Workflow 整合，呈現即時任務狀態。"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: draft
+
+  - id: devfest-agent-factory-verified-workflow/control-execution-boundary
+    content_id: devfest-agent-factory-verified-workflow
+    issue:
+      number: 20
+      url: https://github.com/SyuanTsai/Media-Assets/issues/20
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/20#issuecomment-7757189337"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/2d3c1e01-7aa0-4719-b1c7-1ff95fad72ef
+      description: "大腦與手腳分離。原創圖解，依現場演講內容重新繪製。"
+      semantic_filename: control-execution-boundary-0e514c4d.svg
+      sha256: 0e514c4d67a5cdb6ed5cf64754503af1c8607e9997d85baee2b419ba1803e6a8
+      bytes: 2379
+      content_type: image/svg+xml
+      width: 800
+      height: 630
+    delivery_url: https://github.com/user-attachments/assets/2d3c1e01-7aa0-4719-b1c7-1ff95fad72ef
+    alt: "中央 Agent 負責調度，透過 MCP 限定可操作的路徑及工作，實際執行於地端或雲端，敏感憑證與高風險操作保留控制。"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: draft
+
+  - id: devfest-agent-factory-verified-workflow/model-routing-cost-tradeoff
+    content_id: devfest-agent-factory-verified-workflow
+    issue:
+      number: 20
+      url: https://github.com/SyuanTsai/Media-Assets/issues/20
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/20#issuecomment-7757190352"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/ec3c0636-13f1-40e9-b68a-4312a43e9d62
+      description: "依工作性質選擇模型。原創圖解，依現場演講內容重新繪製。"
+      semantic_filename: model-routing-cost-tradeoff-3b83f80d.svg
+      sha256: 3b83f80d3b8ed50b037b2e88d28510e11ae492a8882bb48b2824e140922c699f
+      bytes: 1662
+      content_type: image/svg+xml
+      width: 800
+      height: 410
+    delivery_url: https://github.com/user-attachments/assets/ec3c0636-13f1-40e9-b68a-4312a43e9d62
+    alt: "例行工作優先低成本模型，探索或重型任務需要時採用強模型；快取命中亦影響費用。"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: draft
