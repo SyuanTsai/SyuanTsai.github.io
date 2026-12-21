@@ -428,3 +428,69 @@ assets:
     uploaded_at: 2026-12-16
     verified_at: 2026-12-16
     status: in-use
+
+  - id: ai-coding-skill-engineering/experience-to-skill
+    content_id: ai-coding-skill-engineering
+    issue:
+      number: 22
+      url: https://github.com/SyuanTsai/Media-Assets/issues/22
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/22#issuecomment-7764475684"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/b4f6aa3f-6a60-4d69-a514-2d19a814a2f9
+      description: "原創學習筆記圖解；未使用課程投影片或截圖"
+      semantic_filename: experience-to-skill.png
+      sha256: 2e9deb00617973c5c283cac1d309f5dbcea5b03c0780b4441c15e7ad4a44c49f
+      bytes: 93714
+      content_type: image/png
+      width: 1320
+      height: 600
+    delivery_url: https://github.com/user-attachments/assets/b4f6aa3f-6a60-4d69-a514-2d19a814a2f9
+    alt: "從實際任務保存成果與失敗、分析差距、封裝方法到新對話獨立驗證，失敗時回到流程迭代。"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: in-use
+
+  - id: ai-coding-skill-engineering/progressive-disclosure
+    content_id: ai-coding-skill-engineering
+    issue:
+      number: 22
+      url: https://github.com/SyuanTsai/Media-Assets/issues/22
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/22#issuecomment-7764499605"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/325ae35b-bad3-4570-b0ca-2b768305cd6c
+      description: "原創學習筆記圖解；未使用課程投影片或截圖"
+      semantic_filename: progressive-disclosure.png
+      sha256: a55f155bb892e86b723b49671d8b8490e9fbd4273e2e2c0e55a92ced44f5a094
+      bytes: 113486
+      content_type: image/png
+      width: 1320
+      height: 600
+    delivery_url: https://github.com/user-attachments/assets/325ae35b-bad3-4570-b0ca-2b768305cd6c
+    alt: "三層技能資源：Metadata 用於辨識，SKILL.md 提供操作規則，參考文件與腳本按需取得；上下文成本受載入機制影響。"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: in-use
+
+  - id: ai-coding-skill-engineering/skill-evaluation
+    content_id: ai-coding-skill-engineering
+    issue:
+      number: 22
+      url: https://github.com/SyuanTsai/Media-Assets/issues/22
+      record: "https://github.com/SyuanTsai/Media-Assets/issues/22#issuecomment-7764512370"
+    source:
+      storage: github-issue-attachment
+      url: https://github.com/user-attachments/assets/603b8bf6-7778-4455-9ace-67d01d4b076b
+      description: "原創學習筆記圖解；未使用課程投影片或截圖"
+      semantic_filename: skill-evaluation.png
+      sha256: 136986a5e8b66aa97dabf58d8cd14a66d650cb8a743d929964e5cd0cd5f2fddb
+      bytes: 82838
+      content_type: image/png
+      width: 1320
+      height: 600
+    delivery_url: https://github.com/user-attachments/assets/603b8bf6-7778-4455-9ace-67d01d4b076b
+    alt: "同一組測試案例分流至未使用技能或舊版基準及候選技能，最後比較正確性、觸發準確度、時間、Token 和人工評語。"
+    uploaded_at: 2026-12-16
+    verified_at: 2026-12-16
+    status: in-use
